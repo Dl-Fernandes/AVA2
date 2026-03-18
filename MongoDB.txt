@@ -1,0 +1,13 @@
+PROJETO: Sistema de Atendimento Inteligente para Clínicas Médicas
+ALUNO: Daniel Lima Fernandes
+
+--- CONFIGURAÇÕES DO BANCO ---
+BANCO DE DADOS: MongoDB Atlas (Nuvem)
+URI DE CONEXÃO: A URI de conexão completa com as credenciais de acesso encontra-se no arquivo .env na pasta clinica-backend.
+
+--- COLEÇÕES UTILIZADAS ---
+1. users: Armazena Pacientes e Administradores (Senhas criptografadas com Bcrypt).
+2. consultas: Armazena os agendamentos vinculados aos IDs dos usuários.
+
+--- OBSERVAÇÕES ---
+As chaves de API (OpenWeather) e a String de Conexão do Banco estão configuradas no arquivo .env dentro da pasta clinica-backend.
